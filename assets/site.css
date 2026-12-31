@@ -30,6 +30,17 @@
   --g-peach: #ffc4a6;
   --g-ink: #0c4250;
 }
+.theme-purrhouse {
+  --g-bg: #1b2454;
+  --g-glow: #4a58a8;
+  --g-dot: #8d9ad6;
+  --g-accent: #ffd84d;
+  --g-accent-deep: #c98a00;
+  --g-gold: #ffd84d;
+  --g-plate: #fffdf8;
+  --g-peach: #f9b062;
+  --g-ink: #17293a;
+}
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
