@@ -41,6 +41,9 @@
   --g-peach: #f9b062;
   --g-ink: #17293a;
 }
+/* Its accent is yellow: dark words on it, and a deeper tone where it is the text. */
+.theme-purrhouse .btn-hot, .theme-purrhouse .steps > li::before { color: var(--g-ink); }
+.theme-purrhouse .eyebrow { color: #8a5f00; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
