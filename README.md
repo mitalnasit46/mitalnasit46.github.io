@@ -19,7 +19,7 @@ sitemap.xml, robots.txt
 
 1. Copy `arroway/` to `<slug>/`, then replace the media with the same file names and rewrite the text.
 2. Add a `.theme-<slug>` block to `assets/site.css` with the game's colours, and set `<body class="theme-<slug>">`.
-3. Add an `<article class="game-card theme-<slug>">` to the shelf in `index.html`, and add the game to both footers.
+3. Add an `<article class="game-card theme-<slug>">` to the shelf in `index.html`, and add the game to the menu and every footer. Games are always listed A to Z.
 4. Add the page to `sitemap.xml`.
 5. Put the game's privacy policy at `/<slug>/privacy/`. Arroway's stays at `/arroway-privacy/` (its own repo), because the app and Play Console already link there.
 6. If the game shows ads from a new AdMob account, add that line to `app-ads.txt`.
